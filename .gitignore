@@ -9,10 +9,3 @@
 .cxx
 local.properties
 
-# Documentation files
-RESUMEN_IMPLEMENTACION.md
-CHECKLIST_VERIFICACION.md
-DOCUMENTACION_TECNICA.md
-INSTRUCCIONES_EJECUCION.md
-cleanup.bat
-
