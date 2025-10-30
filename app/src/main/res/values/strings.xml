@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Gestión de Tareas</string>
+    <string name="app_title">Gestión de Tareas</string>
+    <string name="tarea_completada">Completada</string>
+    <string name="tarea_pendiente">Pendiente</string>
+    <string name="fecha_tope">Fecha tope: %s</string>
+    <string name="logo_description">Logo</string>
+    <string name="tareas_pendientes">Tareas pendientes</string>
+</resources>
